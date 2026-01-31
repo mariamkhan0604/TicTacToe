@@ -1,5 +1,7 @@
 body {
   margin: 0;
+  background: linear-gradient(135deg, #2b2f77, #141852);
+
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
